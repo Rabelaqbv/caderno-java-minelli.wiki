@@ -19,3 +19,5 @@
 
 # 5 Condições 
 https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/main%20(1).kt
+
+# 6 
