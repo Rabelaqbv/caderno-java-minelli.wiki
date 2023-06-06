@@ -20,6 +20,11 @@
 # 5 Condições 
 https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/main%20(1).kt
 
-# 6 https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/6
+# 6 
+https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/6
 
-# 7 https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/7
+# 7 
+https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/7
+
+# 8
+https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/8
