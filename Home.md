@@ -28,3 +28,6 @@ https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/7
 
 # 8
 https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/8
+
+# 9 
+https://github.com/Rabelaqbv/caderno-java-minelli/blob/main/9%20booleana
